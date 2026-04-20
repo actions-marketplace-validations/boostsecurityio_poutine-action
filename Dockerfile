@@ -1,4 +1,4 @@
-FROM ghcr.io/boostsecurityio/poutine:1.0.5@sha256:78ae25c85116235bba33c2b26c79c10350e9dcfb0e0031e7392588920a2b1550
+FROM ghcr.io/boostsecurityio/poutine:1.1.4@sha256:c7f2ffa1516372b9f6b8e0b59fd0e91a2a043ab7d0741654166fbda6d41338cd
 
 USER root
 
